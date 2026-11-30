@@ -7,7 +7,7 @@ set -euo pipefail
 umask 0022
 
 PKG_NAME="podmesh-meshsql-node"
-PKG_VERSION="2.5.6"
+PKG_VERSION="2.6.0"
 PKG_ARCH="all"
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 BUILD_DIR="$(mktemp -d /tmp/build-${PKG_NAME}.XXXXXX)"

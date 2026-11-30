@@ -1,16 +1,16 @@
-# AI-First Installation & Usage — `podmesh-meshsql-node` (`@podmesh/meshsql` v2.5.6)
+# AI-First Installation & Usage — `podmesh-meshsql-node` (`@podmesh/meshsql` v2.6.0)
 
 ## 1. Installation
 
 ### Option A — Git / npm Dependency in `package.json`
 ```bash
-npm install github:xavdp-pro/podmesh-meshsql-node#v2.5.6
+npm install github:xavdp-pro/podmesh-meshsql-node#v2.6.0
 ```
 
 ### Option B — Debian 13 (Trixie) System Package
 ```bash
 ./packaging/build-deb-meshsql-node.sh
-sudo dpkg -i dist/podmesh-meshsql-node_2.5.6_all.deb
+sudo dpkg -i dist/podmesh-meshsql-node_2.6.0_all.deb
 ```
 Installs the zero-dependency ESM module into `/usr/share/meshsql/node/src/index.js`.
 

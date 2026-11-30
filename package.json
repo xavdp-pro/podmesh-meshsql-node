@@ -1,6 +1,6 @@
 {
   "name": "@podmesh/meshsql",
-  "version": "2.5.6",
+  "version": "2.6.0",
   "description": "Official zero-dependency Node.js ESM SDK for PodMesh MeshSQL (persistent 0600 Unix Domain Socket, HTTP multi-node failover, idempotent Raft transactions, and RANGE/HASH partitioning)",
   "license": "AGPL-3.0-or-later",
   "author": "Xavier de Poorter <xavier@xavdp.pro>",

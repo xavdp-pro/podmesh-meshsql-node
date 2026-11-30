@@ -69,7 +69,7 @@ test('MeshSqlClient end-to-end over persistent 0600 UDS + HTTP failover + RANGE 
 
   const st = await db.status();
   assert.equal(st.ok, true);
-  assert.equal(st.version, '2.5.6');
+  assert.equal(st.version, '2.6.0');
 
   // 2. DDL + bulk insertMany + idempotent requestId check
   await db.exec(

@@ -1,8 +1,8 @@
-# PodMesh MeshSQL Node.js SDK (`@podmesh/meshsql` v2.5.6)
+# PodMesh MeshSQL Node.js SDK (`@podmesh/meshsql` v2.6.0)
 
 [**AI-First Install & Usage**](AI_INSTALL_AND_CONFIG.md) · [Intent](INTENT.md) · [Law](LAW.md) · [Lineage](LINEAGE.md) · [Agents](AGENTS.md) · [Dedication](DEDICATION.md)
 
-> **Official Zero-Dependency Node.js ESM Client for [`podmesh-meshsql`](https://github.com/xavdp-pro/podmesh-meshsql) · Persistent `0600` Unix Domain Socket (`~0.05 ms` IPC) · Multi-Node HTTP Failover · Automatic UUIDv4 Raft Idempotency · `RANGE` WORM & Scatter-Gather Helpers**
+> **Official Zero-Dependency Node.js ESM Client for [`podmesh-meshsql`](https://github.com/xavdp-pro/podmesh-meshsql) · Native `meshsql/f1` (`MSF1`) Multiplexed Binary Wire Protocol over `0600` UDS & `TCP_NODELAY` · Multi-Node Failover · Automatic UUIDv4 Raft Idempotency · `RANGE` WORM & Scatter-Gather Helpers**
 
 `@podmesh/meshsql` (`podmesh-meshsql-node`) is the official Node.js ESM client for the **PodMesh MeshSQL** 1-to-N P2P distributed SQL engine. Built strictly on native Node.js 20+ primitives (`node:net`, `node:crypto`, `fetch`) with **zero external npm dependencies** and **zero `node-gyp` C++ addons**, it survives every Node.js runtime upgrade effortlessly.
 
