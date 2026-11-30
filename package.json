@@ -1,0 +1,42 @@
+{
+  "name": "@podmesh/meshsql",
+  "version": "2.5.6",
+  "description": "Official zero-dependency Node.js ESM SDK for PodMesh MeshSQL (persistent 0600 Unix Domain Socket, HTTP multi-node failover, idempotent Raft transactions, and RANGE/HASH partitioning)",
+  "license": "AGPL-3.0-or-later",
+  "author": "Xavier de Poorter <xavier@xavdp.pro>",
+  "homepage": "https://github.com/xavdp-pro/podmesh-meshsql-node",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xavdp-pro/podmesh-meshsql-node.git"
+  },
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "LICENSE",
+    "README.md",
+    "AI_INSTALL_AND_CONFIG.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "meshsql",
+    "podmesh",
+    "meshfs",
+    "sqlite",
+    "openraft",
+    "distributed-sql",
+    "p2p-database"
+  ]
+}
