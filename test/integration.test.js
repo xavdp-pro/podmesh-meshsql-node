@@ -122,7 +122,8 @@ test('MeshSqlClient end-to-end over persistent 0600 UDS + HTTP failover + RANGE 
     (err) => err instanceof MeshSqlError && err.code === 'LockingReadUnsupported'
   );
 
-  // 5. RANGE WORM partitions + parallel scatterQuery over UDS!
+  // 5. RANGE WORM & HASH partitions + parallel scatterQuery over UDS!
+  await db.createHashPartition('shard_0', 'tenants', 0, 4);
   await db.createRangePartition('sal_2025', '2025-01-01', '2026-01-01');
   await db.createRangePartition('sal_2026', '2026-01-01', '2027-01-01');
 

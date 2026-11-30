@@ -75,7 +75,7 @@ export class MeshSqlClient {
   addPeer(peerId: number, peerUrl: string, options?: { group?: string; strictQuorum?: boolean }): Promise<Record<string, any>>;
   removePeer(peerId: number, options?: { group?: string; strictQuorum?: boolean }): Promise<Record<string, any>>;
   createRangePartition(partitionId: string, startInclusive: string, endExclusive: string): Promise<Record<string, any>>;
-  createHashPartition(partitionId: string, bucketIndex: number, totalBuckets: number): Promise<Record<string, any>>;
+  createHashPartition(partitionId: string, tableFamily: string, bucketIndex: number, totalBuckets: number): Promise<Record<string, any>>;
   sealPartition(partitionId: string): Promise<Record<string, any>>;
   dropPartition(partitionId: string): Promise<Record<string, any>>;
   scatterQuery<T = Record<string, any>>(

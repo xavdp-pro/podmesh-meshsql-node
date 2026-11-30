@@ -653,13 +653,20 @@ export class MeshSqlClient {
    * Creates an autonomous `HASH` bucket partition.
    *
    * @param {string} partitionId
+   * @param {string} tableFamily
    * @param {number} bucketIndex
    * @param {number} totalBuckets
    */
-  async createHashPartition(partitionId, bucketIndex, totalBuckets) {
+  async createHashPartition(partitionId, tableFamily, bucketIndex, totalBuckets) {
     const body = {
       partition_id: partitionId,
-      kind: { hash_bucket: { bucket_index: bucketIndex, total_buckets: totalBuckets } },
+      kind: {
+        hash: {
+          table_family: tableFamily,
+          bucket_index: bucketIndex,
+          total_buckets: totalBuckets,
+        },
+      },
     };
     const resp = await this.#dispatch(
       { op: 'partition_create', ...body },
