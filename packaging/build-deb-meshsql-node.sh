@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# PodMesh MeshSQL Node.js SDK v2.5.6 — Debian 13 (Trixie) Package Builder
+# PodMesh MeshSQL Node.js SDK v2.6.0 — Debian 13 (Trixie) Package Builder
 # Installs zero-dependency ESM SDK into /usr/share/meshsql/node/
 # =============================================================================
 set -euo pipefail
@@ -36,13 +36,14 @@ Section: javascript
 Priority: optional
 Architecture: ${PKG_ARCH}
 Installed-Size: ${INSTALLED_SIZE}
-Recommends: podmesh-meshsql (>= 2.5.6), nodejs (>= 20)
+Recommends: podmesh-meshsql (>= 2.6.0), nodejs (>= 20)
 Maintainer: Xavier de Poorter <xavier@xavdp.pro>
 Homepage: https://github.com/xavdp-pro/podmesh-meshsql-node
-Description: Official zero-dependency Node.js ESM SDK for PodMesh MeshSQL (v2.5.6)
- Pure Node.js ESM client (@podmesh/meshsql) providing persistent 0600 Unix
- Domain Socket IPC, HTTP multi-node failover, UUIDv4 Raft transaction
- idempotency, and RANGE/HASH partition helpers with zero external dependencies.
+Description: Official zero-dependency Node.js ESM SDK for PodMesh MeshSQL (v2.6.0)
+ Pure Node.js ESM client (@podmesh/meshsql) providing multiplexed MSF1 binary
+ framing over persistent 0600 Unix Domain Sockets and TCP_NODELAY channels,
+ HTTP multi-node failover, UUIDv4 Raft transaction idempotency, and RANGE/HASH
+ partition helpers with zero external dependencies.
 EOF
 chmod 0644 "${BUILD_DIR}/DEBIAN/control"
 
